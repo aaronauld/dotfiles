@@ -1,3 +1,5 @@
+# Shared git defaults. Included from ~/.gitconfig by the installer,
+# so your identity, credential helper and safe.directory entries stay untouched.
 [filter "lfs"]
 	clean = git-lfs clean -- %f
 	smudge = git-lfs smudge -- %f
@@ -5,5 +7,13 @@
 	required = true
 [core]
 	autocrlf = input
+[init]
+	defaultBranch = main
 [pull]
 	rebase = false
+[push]
+	autoSetupRemote = true
+[fetch]
+	prune = true
+[rerere]
+	enabled = true

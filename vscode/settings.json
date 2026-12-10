@@ -20,5 +20,6 @@
   },
   "[python]": {
     "editor.formatOnType": true
-  }
+  },
+  "claudeCode.preferredLocation": "panel"
 }
